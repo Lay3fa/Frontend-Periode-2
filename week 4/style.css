@@ -1,0 +1,109 @@
+/* Body */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Background */
+
+.bg-cirkles {
+    min-height: 300vh;
+
+    background:
+        radial-gradient(circle at center,
+            rgb(255 255 255 / 0.03) 0vw,
+            rgb(255 255 255 / 0.03) 25vw,
+            transparent 0%),
+        radial-gradient(circle at center,
+            rgb(255 255 255 / 0.06) 25vw,
+            rgb(255 255 255 / 0.063) 50vw,
+            transparent 0%),
+        radial-gradient(circle at center,
+            rgb(255 255 255 / 0.06) 50vw,
+            rgb(255 255 255 / 0.09) 75vw,
+            transparent 0%),
+        hsl(246, 96%, 10%);
+}
+
+/* All bubbles */
+
+.bubble {
+    width: 145px;
+    min-height: 95px;
+    background-color: #eeeeee;
+    border-radius: 8px;
+    border: none;
+    color: black;
+}
+
+.bubble h5 {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Bubble 1: Fixed */
+
+.first-bubble {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 10;
+}
+
+/* Main container */
+
+.bubble-container {
+    position: relative;
+    width: 585px;
+    height: 1500px;
+    margin: 20px auto;
+    border: 1px solid rgb(120, 25, 45);
+}
+
+/* Bubble 2: Counter */
+
+.counter-bubble {
+    position: absolute;
+    top: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Bubble 3: Bottom right */
+
+.bottom-bubble {
+    position: absolute;
+    right: 15px;
+    bottom: 15px;
+}
+
+/* Bubble 4: Sticky */
+
+.sticky-bubble {
+    position: sticky;
+    top: 15px;
+    margin-left: 20%;
+    margin-top: 135px;
+}
+
+/* Bubble 5: Right */
+
+.right-bubble {
+    position: absolute;
+    top: 290px;
+    left: 50%;
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+    .bubble-container {
+        width: 90%;
+    }
+
+    .first-bubble {
+        width: 130px;
+    }
+}
